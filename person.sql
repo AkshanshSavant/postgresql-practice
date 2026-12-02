@@ -1,5 +1,4 @@
-create table person(
-id INT,
-name VARCHAR(100),
-city VARCHAR(100)
-)
+delete from person 
+where id = 101;
+
+select * from person;
