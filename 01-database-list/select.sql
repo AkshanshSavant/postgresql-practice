@@ -1,0 +1,1 @@
+SELECT Datname from pg_database;
