@@ -49,5 +49,14 @@ select LOWER('AKSHANSH');
 select UPPER(fname)from employee_table;
 select LOWER(lname) from employee_table;
 
+-----LEFT & RIGHT---------------------
+select LEFT('HELLO WORLD', 4); 
+select RIGHT('HELLO WORLD', 5);
 
+---------TRIM----------------
+select length('   HELL   ');
+select length(TRIM('   HELL   '));
 
+---POSITION-----------------
+select POSITION('sh' in 'Akshansh');
+select POSITION('nsh' in 'Akshansh');
