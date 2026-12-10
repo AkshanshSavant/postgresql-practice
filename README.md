@@ -1,13 +1,14 @@
-# 🐘 PostgreSQL Practice
+<p align="center">
+  <img src="https://wiki.postgresql.org/images/a/a4/PostgreSQL_logo.3colors.svg" width="220" alt="PostgreSQL Logo"/>
+</p>
 
-### My Hands-on SQL Learning Journey | Data Analytics
+<h1 align="center">PostgreSQL Practice</h1>
 
-Welcome to my PostgreSQL Practice Repository!
+<h3 align="center">My Hands-on SQL Learning Journey | Data Analytics</h3>
 
-This repository documents my journey of learning SQL through hands-on practice, daily query writing, exploring database concepts, and continuously developing my PostgreSQL skills.
-
-**Learn. Practice. Analyze. Improve.**
-
+<p align="center">
+  Learn. Practice. Analyze. Improve.
+</p>
 ---
 
 ## 🛠️ Tech Stack & Tools
