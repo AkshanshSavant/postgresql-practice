@@ -43,6 +43,7 @@
 | 07  | CASE Expressions            | ✅ Practiced |
 | 08  | Table Relationships         | ✅ Practiced |
 | 09  | SQL JOINs                   | ✅ Practiced |
+| 10  | Many-to-Many-Relationship   | ✅ Practiced |
 
 **🚀 More SQL topics coming soon!**
 
@@ -72,8 +73,9 @@ This repository is organized topic-wise to keep daily practice queries structure
 - `07-CASE-Expression`
 - `08-Relationships-&-Store-db`
 - `09-JOINS`
+- `10-Many-to-Many-Relationship`
 - `Practice Questions 1`
-
+  
 ---
 
 ## 📈 Learning Progress
