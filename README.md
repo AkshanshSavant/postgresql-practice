@@ -44,8 +44,9 @@
 | 08  | Table Relationships         | ✅ Practiced |
 | 09  | SQL JOINs                   | ✅ Practiced |
 | 10  | Many-to-Many-Relationship   | ✅ Practiced |
-
-**🚀 More SQL topics coming soon!**
+| 11  | VIEWS-HAVING-CLAUSE         | ✅ Practiced |
+| 12  | STORED, USER-DEFINED, WINDOWS FUNCTIONS       | ✅ Practiced |           
+| 13  | CTE                         | ✅ Practiced |
 
 ---
 
@@ -74,6 +75,9 @@ This repository is organized topic-wise to keep daily practice queries structure
 - `08-Relationships-&-Store-db`
 - `09-JOINS`
 - `10-Many-to-Many-Relationship`
+- `11-VIEWS-HAVING-CLAUSE`
+- `12-STORED, USER-DEFINED, WINDOWS FUNCTIONS`
+- `13-CTE`
 - `Practice Questions 1`
   
 ---
